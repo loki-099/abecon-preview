@@ -1,24 +1,24 @@
 1:"$Sreact.fragment"
-2:I[950,[],""]
-3:I[7312,["39","static/chunks/app/error-0f6ba2e919ce5851.js"],"default"]
-4:I[6694,[],""]
-5:I[9404,["209","static/chunks/209-415a0847be2ff3b0.js","345","static/chunks/app/not-found-008ed8b5b841b795.js"],"Navbar"]
-6:I[3009,["209","static/chunks/209-415a0847be2ff3b0.js","345","static/chunks/app/not-found-008ed8b5b841b795.js"],""]
-7:I[7965,[],"ClientPageRoot"]
-8:I[409,["209","static/chunks/209-415a0847be2ff3b0.js","974","static/chunks/app/page-a6ff4f91baa875c7.js"],"default"]
-b:I[7354,[],"OutletBoundary"]
-d:I[3624,[],"AsyncMetadataOutlet"]
-f:I[7354,[],"ViewportBoundary"]
-11:I[7354,[],"MetadataBoundary"]
+2:I[9766,[],""]
+3:I[8579,["39","static/chunks/app/error-bf06e761b09b86ac.js"],"default"]
+4:I[8924,[],""]
+5:I[2162,["297","static/chunks/297-7295b248ad97a1e5.js","345","static/chunks/app/not-found-92f05a44fd6a79a9.js"],"Navbar"]
+6:I[2619,["297","static/chunks/297-7295b248ad97a1e5.js","345","static/chunks/app/not-found-92f05a44fd6a79a9.js"],""]
+7:I[1959,[],"ClientPageRoot"]
+8:I[8198,["297","static/chunks/297-7295b248ad97a1e5.js","974","static/chunks/app/page-b1683af47a79ce9e.js"],"default"]
+b:I[4431,[],"OutletBoundary"]
+d:I[5278,[],"AsyncMetadataOutlet"]
+f:I[4431,[],"ViewportBoundary"]
+11:I[4431,[],"MetadataBoundary"]
 12:"$Sreact.suspense"
-14:I[5327,[],""]
+14:I[7150,[],""]
 :HL["/abecon-preview/_next/static/css/5b33647874b8b124.css","style"]
 :HL["/abecon-preview/_next/static/css/5a99d82e9f9b6d77.css","style"]
-0:{"P":null,"b":"zbzANa1HjbZTb1ppN2rSg","p":"/abecon-preview","c":["",""],"i":false,"f":[[["",{"children":["__PAGE__",{}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/abecon-preview/_next/static/css/5b33647874b8b124.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"__variable_8ae005 __variable_d3c0fd","children":["$","body",null,{"className":"min-h-screen bg-psabe-surface text-psabe-ink font-sans antialiased","children":["$","$L2",null,{"parallelRouterKey":"children","error":"$3","errorStyles":[],"errorScripts":[],"template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"min-h-screen bg-psabe-surface","children":[["$","$L5",null,{}],["$","main",null,{"className":"mx-auto max-w-md px-4 py-20 text-center","children":["$","div",null,{"className":"rounded-2xl border border-psabe-border bg-white p-8 shadow-sm","children":[["$","div",null,{"className":"text-5xl font-black text-psabe-primary","children":"404"}],["$","h1",null,{"className":"mt-2 text-xl font-extrabold text-psabe-ink","children":"Page Not Found"}],["$","p",null,{"className":"mt-2 text-xs text-psabe-muted","children":"The route you requested does not exist on this convention portal."}],["$","$L6",null,{"href":"/","className":"mt-6 inline-block rounded-xl bg-psabe-primary px-6 py-2.5 text-sm font-bold text-white","children":"Return Home"}]]}]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]]}],{"children":["__PAGE__",["$","$1","c",{"children":[["$","$L7",null,{"Component":"$8","searchParams":{},"params":{},"promises":["$@9","$@a"]}],[["$","link","0",{"rel":"stylesheet","href":"/abecon-preview/_next/static/css/5a99d82e9f9b6d77.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","$Lb",null,{"children":["$Lc",["$","$Ld",null,{"promise":"$@e"}]]}]]}],{},null,false]},null,false],["$","$1","h",{"children":[null,[["$","$Lf",null,{"children":"$L10"}],null],["$","$L11",null,{"children":["$","div",null,{"hidden":true,"children":["$","$12",null,{"fallback":null,"children":"$L13"}]}]}]]}],false]],"m":"$undefined","G":["$14",[]],"s":false,"S":true}
+0:{"P":null,"b":"QYUaP1jjFEburqv7CBPLD","p":"/abecon-preview","c":["",""],"i":false,"f":[[["",{"children":["__PAGE__",{}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/abecon-preview/_next/static/css/5b33647874b8b124.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"__variable_8ae005 __variable_d3c0fd","children":["$","body",null,{"className":"min-h-screen bg-psabe-surface text-psabe-ink font-sans antialiased","children":["$","$L2",null,{"parallelRouterKey":"children","error":"$3","errorStyles":[],"errorScripts":[],"template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"min-h-screen bg-psabe-surface","children":[["$","$L5",null,{}],["$","main",null,{"className":"mx-auto max-w-md px-4 py-20 text-center","children":["$","div",null,{"className":"rounded-2xl border border-psabe-border bg-white p-8 shadow-sm","children":[["$","div",null,{"className":"text-5xl font-black text-psabe-primary","children":"404"}],["$","h1",null,{"className":"mt-2 text-xl font-extrabold text-psabe-ink","children":"Page Not Found"}],["$","p",null,{"className":"mt-2 text-xs text-psabe-muted","children":"The route you requested does not exist on this convention portal."}],["$","$L6",null,{"href":"/","className":"mt-6 inline-block rounded-xl bg-psabe-primary px-6 py-2.5 text-sm font-bold text-white","children":"Return Home"}]]}]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]]}],{"children":["__PAGE__",["$","$1","c",{"children":[["$","$L7",null,{"Component":"$8","searchParams":{},"params":{},"promises":["$@9","$@a"]}],[["$","link","0",{"rel":"stylesheet","href":"/abecon-preview/_next/static/css/5a99d82e9f9b6d77.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","$Lb",null,{"children":["$Lc",["$","$Ld",null,{"promise":"$@e"}]]}]]}],{},null,false]},null,false],["$","$1","h",{"children":[null,[["$","$Lf",null,{"children":"$L10"}],null],["$","$L11",null,{"children":["$","div",null,{"hidden":true,"children":["$","$12",null,{"fallback":null,"children":"$L13"}]}]}]]}],false]],"m":"$undefined","G":["$14",[]],"s":false,"S":true}
 9:{}
 a:"$0:f:0:1:2:children:1:props:children:0:props:params"
 10:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#1B4332"}]]
 c:null
-15:I[168,[],"IconMark"]
+15:I[622,[],"IconMark"]
 e:{"metadata":[["$","title","0",{"children":"ABECON 2027 — 30th PSABE-PPG Mindanao-Wide Convention"}],["$","meta","1",{"name":"description","content":"30th PSABE-PPG Mindanao-Wide Convention (ABECON 2027) at the University of Southern Mindanao — bringing together learners, leaders, and future Agricultural and Biosystems Engineers."}],["$","link","2",{"rel":"icon","href":"/abecon-preview/assets/img/abecon-round-logo.png"}],["$","$L15","3",{}]],"error":null,"digest":"$undefined"}
 13:"$e:metadata"
